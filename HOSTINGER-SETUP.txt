@@ -1,0 +1,18 @@
+PAW & PLAY - HOSTINGER STATIC WEBSITE
+====================================
+1. In Hostinger hPanel, open the website/subdomain's File Manager. Locate the actual document root for that subdomain (it may not be the main domain's public_html).
+2. Back up the existing site. Remove or move any old/conflicting index.php/index.html and old site files or rewrite rules only after making a backup.
+3. Upload this ZIP into that document root and extract there. The archive contains index.html directly at its root.
+4. Verify index.html, .htaccess, _next, assets, fonts, shop, about, cart, account, contact and order are directly inside the subdomain root. Do not leave everything nested inside a new ZIP-named folder.
+5. Open https://YOUR-SUBDOMAIN.YOUR-DOMAIN/ and try /shop/, /about/ and /contact/. Activate SSL if necessary, as browser checkout uses secure browser APIs. Clear cache if you still see the old site.
+6. Once extracted and verified, delete the ZIP from the public document root if desired.
+
+No npm, Node.js server, build command, database or API key is needed for this static demo.
+Do NOT delete _next or the *.txt files alongside each index.html: Next.js client navigation uses them.
+This build assumes deployment at a domain/subdomain root, not a URL path like /pets/.
+The contact map uses external OpenFreeMap tiles and needs internet connectivity.
+
+Demo-only: Shopping cart, wishlist, demo sign-in and demo checkout use local browser state.
+No card/wallet payment, real order fulfillment, contact message or newsletter signup is sent.
+No live inventory, account security, or database. Connect a genuine backend before real commerce.
+The body font uses the existing local DM Sans font to avoid a remote font dependency.

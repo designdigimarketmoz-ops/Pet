@@ -1,0 +1,12 @@
+# Static Next.js export for a Hostinger subdomain document root.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_mime.c>
+    AddType text/javascript .js
+    AddType text/css .css
+    AddType font/woff2 .woff2
+    AddType image/avif .avif
+    AddType video/webm .webm
+    AddType video/mp4 .mp4
+    AddType text/plain .txt
+</IfModule>
